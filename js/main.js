@@ -15,8 +15,3 @@
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(update);
   update();
 })();
-
-// Static preview: submission stays disabled until a backend is configured.
-document.querySelectorAll("form").forEach(form => {
-  form.addEventListener("submit", event => event.preventDefault());
-});
